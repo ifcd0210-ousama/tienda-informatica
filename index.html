@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TechZone - Tu tienda de informática de confianza. Ordenadores, componentes, periféricos y más.">
+    <title>TechZone - Tienda de Informática</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- CABECERA -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <i class="fas fa-microchip"></i>
+                <span>Tech<strong>Zone</strong></span>
+            </div>
+            <div class="header-info">
+                <span><i class="fas fa-phone"></i> 900 123 456</span>
+                <span><i class="fas fa-envelope"></i> info@techzone.es</span>
+            </div>
+            <button class="menu-toggle" aria-label="Abrir menú">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- NAVEGACIÓN -->
+    <nav class="navbar">
+        <ul class="nav-list">
+            <li><a href="index.html" class="active"><i class="fas fa-home"></i> Inicio</a></li>
+            <li><a href="productos.html"><i class="fas fa-laptop"></i> Productos</a></li>
+            <li><a href="servicios.html"><i class="fas fa-tools"></i> Servicios</a></li>
+            <li><a href="nosotros.html"><i class="fas fa-users"></i> Nosotros</a></li>
+            <li><a href="contacto.html"><i class="fas fa-envelope"></i> Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Bienvenido a TechZone</h1>
+                <p>Tu tienda de informática de confianza desde 2010</p>
+                <a href="productos.html" class="btn btn-primary">Ver Productos</a>
+                <a href="contacto.html" class="btn btn-secondary">Contáctanos</a>
+            </div>
+        </section>
+
+        <!-- Categorías destacadas -->
+        <section class="categories">
+            <div class="container">
+                <h2 class="section-title">Nuestras Categorías</h2>
+                <div class="categories-grid">
+                    <article class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                        <h3>Ordenadores</h3>
+                        <p>PCs de escritorio, portátiles y workstations</p>
+                    </article>
+                    <article class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-memory"></i>
+                        </div>
+                        <h3>Componentes</h3>
+                        <p>Procesadores, tarjetas gráficas, RAM y más</p>
+                    </article>
+                    <article class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-keyboard"></i>
+                        </div>
+                        <h3>Periféricos</h3>
+                        <p>Teclados, ratones, monitores y auriculares</p>
+                    </article>
+                    <article class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <h3>Redes</h3>
+                        <p>Routers, switches y cables de red</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Productos destacados -->
+        <section class="featured-products">
+            <div class="container">
+                <h2 class="section-title">Productos Destacados</h2>
+                <div class="products-grid">
+                    <article class="product-card">
+                        <span class="badge">Nuevo</span>
+                        <figure class="product-image">
+                            <i class="fas fa-laptop fa-4x"></i>
+                        </figure>
+                        <div class="product-info">
+                            <h3>Portátil Gaming Pro</h3>
+                            <p>Intel i7, RTX 4060, 16GB RAM</p>
+                            <span class="price">1.299€</span>
+                            <button class="btn-add-cart">
+                                <i class="fas fa-cart-plus"></i> Añadir
+                            </button>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <span class="badge sale">-20%</span>
+                        <figure class="product-image">
+                            <i class="fas fa-tv fa-4x"></i>
+                        </figure>
+                        <div class="product-info">
+                            <h3>Monitor 27" 144Hz</h3>
+                            <p>QHD, IPS, 1ms respuesta</p>
+                            <span class="price"><del>399€</del> 319€</span>
+                            <button class="btn-add-cart">
+                                <i class="fas fa-cart-plus"></i> Añadir
+                            </button>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <figure class="product-image">
+                            <i class="fas fa-microchip fa-4x"></i>
+                        </figure>
+                        <div class="product-info">
+                            <h3>AMD Ryzen 7 7800X3D</h3>
+                            <p>8 núcleos, 16 hilos, 5.0GHz</p>
+                            <span class="price">449€</span>
+                            <button class="btn-add-cart">
+                                <i class="fas fa-cart-plus"></i> Añadir
+                            </button>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <span class="badge hot">Hot</span>
+                        <figure class="product-image">
+                            <i class="fas fa-headphones fa-4x"></i>
+                        </figure>
+                        <div class="product-info">
+                            <h3>Auriculares Gaming 7.1</h3>
+                            <p>Sonido envolvente, RGB, micrófono</p>
+                            <span class="price">89€</span>
+                            <button class="btn-add-cart">
+                                <i class="fas fa-cart-plus"></i> Añadir
+                            </button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Por qué elegirnos -->
+        <section class="why-us">
+            <div class="container">
+                <h2 class="section-title">¿Por qué elegirnos?</h2>
+                <div class="features-grid">
+                    <div class="feature">
+                        <i class="fas fa-shipping-fast"></i>
+                        <h3>Envío Gratis</h3>
+                        <p>En pedidos superiores a 50€</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Garantía 3 años</h3>
+                        <p>En todos nuestros productos</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-headset"></i>
+                        <h3>Soporte 24/7</h3>
+                        <p>Atención técnica especializada</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-undo"></i>
+                        <h3>Devolución fácil</h3>
+                        <p>30 días para devoluciones</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter">
+            <div class="container">
+                <h2>Suscríbete a nuestra newsletter</h2>
+                <p>Recibe ofertas exclusivas y las últimas novedades</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Tu correo electrónico" required>
+                    <button type="submit" class="btn btn-primary">Suscribirse</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>TechZone</h4>
+                <p>Tu tienda de informática de confianza. Ofrecemos los mejores productos y servicios tecnológicos desde 2010.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Categorías</h4>
+                <ul>
+                    <li><a href="productos.html">Ordenadores</a></li>
+                    <li><a href="productos.html">Componentes</a></li>
+                    <li><a href="productos.html">Periféricos</a></li>
+                    <li><a href="productos.html">Software</a></li>
+                    <li><a href="productos.html">Redes</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contacto</h4>
+                <address>
+                    <p><i class="fas fa-map-marker-alt"></i> C/ Tecnología, 123</p>
+                    <p>28001 Madrid, España</p>
+                    <p><i class="fas fa-phone"></i> 900 123 456</p>
+                    <p><i class="fas fa-envelope"></i> info@techzone.es</p>
+                </address>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 TechZone. Todos los derechos reservados.</p>
+            <div class="footer-links">
+                <a href="#">Política de Privacidad</a>
+                <a href="#">Términos y Condiciones</a>
+                <a href="#">Cookies</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
